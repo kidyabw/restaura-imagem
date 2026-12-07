@@ -3,8 +3,8 @@ from pathlib import Path
 
 from src.processamento import (
     carregar_imagem, # type: ignore
-    get_imagem_info, # pyright: ignore[reportUnknownVariableType, reportUnknownVariableType] # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore
-    salvar_imagem
+    get_imagem_info, # pyright: ignore[reportUnknownVariableType, reportUnknownVariableType, reportUnknownVariableType, reportUnknownVariableType] # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore # type: ignore
+    salvar_imagem, # pyright: ignore[reportUnknownVariableType]
 )
 
 

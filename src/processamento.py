@@ -1,6 +1,10 @@
-
 import cv2
+import numpy as np
+
 from pathlib import Path
+from numpy.typing import NDArray
+
+ImageArray = NDArray[np.uint8]
 
 
 def carregar_imagem(image_path, grayscale=False): # type: ignore
