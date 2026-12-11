@@ -53,6 +53,33 @@ Executar este script volta a gerar e substituir esses ficheiros.
 
 ## Como executar o fluxo manual
 
+### Interface para demonstração ao vivo
+
+Inicia a interface desktop com os exemplos do projeto:
+
+~~~powershell
+python demo.py
+~~~
+
+Na interface, as operações podem ser encadeadas. Para demonstrar a remoção de
+ruído, aplica primeiro ruído sal e pimenta, depois o filtro mediano e, se
+desejares, inpainting com a máscara exata gerada pelo ruído. Também podes
+carregar uma fotografia e uma máscara manual. Usa “Reiniciar a partir do
+original” para começar outra demonstração.
+
+#### Criar um executável para Windows
+
+Com o ambiente virtual do projeto ativo, instala a ferramenta de build e gera
+o executável:
+
+~~~powershell
+python -m pip install -r requirements-build.txt
+.\build_windows.ps1
+~~~
+
+O ficheiro resultante fica em dist/RestauraImagemDemo.exe. As fotografias e
+máscaras de exemplo são incluídas no executável.
+
 Executa os comandos a partir da raiz do projeto, com as dependências de `requirements.txt` instaladas:
 
 ```powershell
